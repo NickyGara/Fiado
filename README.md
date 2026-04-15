@@ -1,2 +1,2 @@
 # Fiado
-Quiero desarrollar una plataforma de forma personal para gestionar los prestamos que le hago a mis compañeros, amigos o conocidos. Con esto quiero desarrollar también un cuadro de resumen, fechas de plazos de las devoluciones, ganancias que les cobro por los prestamos y en caso de yo pedir un prestamo, que me indique a quién le debo
+Es una plataforma de forma personal para gestionar los prestamos que se les hace a compañeros, amigos o conocidos. Con esto pretendo desarrollar también un cuadro de resumen, fechas de plazos de las devoluciones, ganancias por prestamos y en caso de yo pedir un prestamo, que me indique a quién se le debe
